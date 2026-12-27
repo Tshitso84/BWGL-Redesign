@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+@theme {
+  --color-amber-gold: #B56100;
+  --color-on-amber-gold: #060606;
+  --color-amber-gold-container: #FFEDE3;
+  --color-on-amber-gold-container: #4D2600;
+  --color-botanical-teal: #0F6B4E;
+  --color-on-botanical-teal: #FFFFFF;
+  --color-slate-heading: #1E293B;
+  --color-whatsapp-green: #15803D;
+  --color-on-whatsapp: #FFFFFF;
+
+  --color-light-primary: #005139;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #0F6B4E;
+  --color-light-on-primary-container: #97E8C4;
+  --color-light-secondary: #545F73;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #D5E0F8;
+  --color-light-on-secondary-container: #1E293B;
+  --color-light-tertiary: #6E3900;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #904D00;
+  --color-light-on-tertiary-container: #FFCFAB;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+
+  --color-light-background: #F7FAF6;
+  --color-light-on-background: #181D1A;
+  --color-light-surface: #F7FAF6;
+  --color-light-surface-dim: #D7DBD7;
+  --color-light-surface-bright: #FFFFFF;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F1F5F0;
+  --color-light-surface-container: #EBEFEA;
+  --color-light-surface-container-high: #E5E9E5;
+  --color-light-surface-container-highest: #E0E3DF;
+  --color-light-on-surface: #181D1A;
+  --color-light-surface-variant: #DAE5DD;
+  --color-light-on-surface-variant: #3F4943;
+  --color-light-outline: #6F7A73;
+  --color-light-outline-variant: #BEC9C1;
+
+  --font-display: "Be Vietnam Pro", system-ui, -apple-system, sans-serif;
+  --font-headline: "Be Vietnam Pro", system-ui, -apple-system, sans-serif;
+  --font-title: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-body: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-label: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "Fira Code", ui-monospace, SFMono-Regular, monospace;
+
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    color-scheme: light;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+}
+
+@keyframes once-pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+}
+
+.animate-once-pulse {
+  animation: once-pulse 1.4s ease-in-out 2;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-once-pulse {
+    animation: none;
+  }
+}
