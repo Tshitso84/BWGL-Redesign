@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import { ChevronRight } from 'lucide-react';
 import { routeToHref, type AppRoute } from '../hooks/useRoute';
 
@@ -9,6 +10,8 @@ interface PageHeaderProps {
   onNavigate: (route: AppRoute) => void;
 }
 
+const HEADER_TEXTURE_IMAGE = '/src/assets/images/page_header_texture_1798399509365.jpg';
+
 export function PageHeader({
   title,
   subtitle,
@@ -16,9 +19,28 @@ export function PageHeader({
   currentLabel,
   onNavigate,
 }: PageHeaderProps) {
+  const [imgFailed, setImgFailed] = useState(false);
+
   return (
-    <section className="bg-light-surface-container-low border-b border-light-outline-variant">
-      <div className="max-w-7xl mx-auto w-full px-4 sm:px-8 py-9 sm:py-12 flex flex-col gap-4">
+    <section className="relative overflow-hidden bg-gradient-to-br from-light-surface-container-low via-[#EDF3EC] to-light-surface-variant/60 border-b border-light-outline-variant">
+      {!imgFailed && (
+        <img
+          src={HEADER_TEXTURE_IMAGE}
+          alt=""
+          aria-hidden="true"
+          referrerPolicy="no-referrer"
+          onError={() => setImgFailed(true)}
+          className="absolute inset-0 w-full h-full object-cover object-right opacity-90 pointer-events-none select-none"
+        />
+      )}
+
+      {/* Subtle left-side scrim to keep typography crisp over the texture */}
+      <div
+        aria-hidden="true"
+        className="absolute inset-0 bg-gradient-to-r from-[#F4F8F3]/82 via-[#F4F8F3]/42 to-transparent pointer-events-none"
+      />
+
+      <div className="relative z-10 max-w-7xl mx-auto w-full px-4 sm:px-8 py-9 sm:py-12 flex flex-col gap-4">
         <nav aria-label="Breadcrumb" className="flex items-center gap-1.5 font-label text-xs font-medium text-light-on-surface-variant">
           <a
             href={routeToHref('/')}
