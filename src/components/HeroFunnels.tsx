@@ -58,7 +58,7 @@ export function HeroFunnels({ onNavigate }: HeroFunnelsProps) {
         {/* Three Distinct Entry Cards */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-6 items-stretch">
           {/* Card A: Commercial & Public-Sector Contracts */}
-          <article className="h-full flex flex-col justify-between gap-6 p-6 rounded-xl bg-light-surface-container-lowest/95 backdrop-blur-md border border-white/70 shadow-lg hover:shadow-xl hover:-translate-y-0.5 transition-all duration-200">
+          <article className="h-full flex flex-col justify-between gap-6 p-6 rounded-xl bg-light-surface-container-lowest/95 backdrop-blur-md border border-white/70 dark:border-light-outline-variant/80 shadow-lg hover:shadow-xl hover:-translate-y-0.5 transition-all duration-200">
             <div className="flex flex-col gap-3">
               <span className="inline-flex items-center justify-center w-11 h-11 rounded-lg bg-light-surface-container-low text-light-primary">
                 <Building2 className="w-5 h-5" aria-hidden="true" />
@@ -85,7 +85,7 @@ export function HeroFunnels({ onNavigate }: HeroFunnelsProps) {
           </article>
 
           {/* Card B: Shop Cleaning Supplies (BoniClean) */}
-          <article className="h-full flex flex-col justify-between gap-6 p-6 rounded-xl bg-light-surface-container-lowest/95 backdrop-blur-md border border-white/70 shadow-lg hover:shadow-xl hover:-translate-y-0.5 transition-all duration-200">
+          <article className="h-full flex flex-col justify-between gap-6 p-6 rounded-xl bg-light-surface-container-lowest/95 backdrop-blur-md border border-white/70 dark:border-light-outline-variant/80 shadow-lg hover:shadow-xl hover:-translate-y-0.5 transition-all duration-200">
             <div className="flex flex-col gap-3">
               <span className="inline-flex items-center justify-center w-11 h-11 rounded-lg bg-light-surface-container-low text-light-primary">
                 <Leaf className="w-5 h-5" aria-hidden="true" />
@@ -112,7 +112,7 @@ export function HeroFunnels({ onNavigate }: HeroFunnelsProps) {
           </article>
 
           {/* Card C: Become a Distributor */}
-          <article className="h-full flex flex-col justify-between gap-6 p-6 rounded-xl bg-light-surface-container-lowest/95 backdrop-blur-md border border-white/70 shadow-lg hover:shadow-xl hover:-translate-y-0.5 transition-all duration-200">
+          <article className="h-full flex flex-col justify-between gap-6 p-6 rounded-xl bg-light-surface-container-lowest/95 backdrop-blur-md border border-white/70 dark:border-light-outline-variant/80 shadow-lg hover:shadow-xl hover:-translate-y-0.5 transition-all duration-200">
             <div className="flex flex-col gap-3">
               <span className="inline-flex items-center justify-center w-11 h-11 rounded-lg bg-amber-gold-container text-on-amber-gold-container">
                 <Store className="w-5 h-5" aria-hidden="true" />

@@ -8,6 +8,7 @@ import { SearchModal } from './components/SearchModal';
 import { WhatsAppFab } from './components/WhatsAppFab';
 import { PRODUCTS } from './data/catalog';
 import { useRoute } from './hooks/useRoute';
+import { useTheme } from './hooks/useTheme';
 import { AboutPage } from './pages/AboutPage';
 import { CommercialPage } from './pages/CommercialPage';
 import { ContactPage } from './pages/ContactPage';
@@ -37,6 +38,7 @@ function loadInitialCart(): CartItem[] {
 
 export default function App() {
   const { route, navigate } = useRoute();
+  const { resolvedTheme, toggleTheme } = useTheme();
   const [showAnnouncement, setShowAnnouncement] = useState(true);
   const [cart, setCart] = useState<CartItem[]>(loadInitialCart);
   const [cartOpen, setCartOpen] = useState(false);
@@ -198,6 +200,8 @@ export default function App() {
       <Header
         currentRoute={route}
         cartCount={cartCount}
+        resolvedTheme={resolvedTheme}
+        onToggleTheme={toggleTheme}
         onNavigate={navigate}
         onOpenSearch={() => setSearchOpen(true)}
         onOpenCart={() => setCartOpen(true)}
@@ -239,7 +243,7 @@ export default function App() {
         <div
           role="status"
           aria-live="polite"
-          className="fixed bottom-5 left-5 z-50 px-4 py-2.5 rounded-full bg-slate-heading text-light-on-primary shadow-lg font-label text-xs sm:text-sm font-semibold flex items-center gap-3"
+          className="fixed bottom-5 left-5 z-50 px-4 py-2.5 rounded-full bg-[#1E293B] dark:bg-[#E0E3DF] text-white dark:text-[#101412] shadow-lg font-label text-xs sm:text-sm font-semibold flex items-center gap-3"
         >
           <span>{toast}</span>
           <button
@@ -248,7 +252,7 @@ export default function App() {
               setToast(null);
               setCartOpen(true);
             }}
-            className="underline underline-offset-2 text-light-on-primary-container hover:text-white"
+            className="underline underline-offset-2 text-[#97E8C4] dark:text-[#005139] hover:text-white dark:hover:text-[#003827]"
           >
             View Cart
           </button>

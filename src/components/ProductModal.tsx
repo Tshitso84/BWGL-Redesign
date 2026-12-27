@@ -51,7 +51,7 @@ export function ProductModal({
         type="button"
         aria-label="Close product details"
         onClick={onClose}
-        className="fixed inset-0 bg-slate-heading/50 backdrop-blur-[2px] cursor-default"
+        className="fixed inset-0 bg-[#0F172A]/55 dark:bg-black/70 backdrop-blur-[2px] cursor-default"
       />
 
       <div className="relative z-10 w-full max-w-3xl max-h-[90vh] overflow-y-auto rounded-2xl bg-light-surface-container-lowest border border-light-outline-variant shadow-2xl grid grid-cols-1 md:grid-cols-2">

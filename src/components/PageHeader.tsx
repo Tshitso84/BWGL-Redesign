@@ -22,7 +22,7 @@ export function PageHeader({
   const [imgFailed, setImgFailed] = useState(false);
 
   return (
-    <section className="relative overflow-hidden bg-gradient-to-br from-light-surface-container-low via-[#EDF3EC] to-light-surface-variant/60 border-b border-light-outline-variant">
+    <section className="relative overflow-hidden bg-gradient-to-br from-light-surface-container-low via-[#EDF3EC] to-light-surface-variant/60 dark:from-[#121714] dark:via-[#161D19] dark:to-[#1C2620] border-b border-light-outline-variant">
       {!imgFailed && (
         <img
           src={HEADER_TEXTURE_IMAGE}
@@ -30,14 +30,14 @@ export function PageHeader({
           aria-hidden="true"
           referrerPolicy="no-referrer"
           onError={() => setImgFailed(true)}
-          className="absolute inset-0 w-full h-full object-cover object-right opacity-90 pointer-events-none select-none"
+          className="absolute inset-0 w-full h-full object-cover object-right opacity-90 dark:opacity-20 dark:invert pointer-events-none select-none"
         />
       )}
 
       {/* Subtle left-side scrim to keep typography crisp over the texture */}
       <div
         aria-hidden="true"
-        className="absolute inset-0 bg-gradient-to-r from-[#F4F8F3]/82 via-[#F4F8F3]/42 to-transparent pointer-events-none"
+        className="absolute inset-0 bg-gradient-to-r from-[#F4F8F3]/82 via-[#F4F8F3]/42 to-transparent dark:from-[#101412]/90 dark:via-[#101412]/55 dark:to-transparent pointer-events-none"
       />
 
       <div className="relative z-10 max-w-7xl mx-auto w-full px-4 sm:px-8 py-9 sm:py-12 flex flex-col gap-4">

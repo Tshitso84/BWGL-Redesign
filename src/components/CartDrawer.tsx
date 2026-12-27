@@ -147,7 +147,7 @@ export function CartDrawer({
         type="button"
         aria-label="Close cart drawer"
         onClick={onClose}
-        className="fixed inset-0 bg-slate-heading/45 backdrop-blur-[2px] cursor-default"
+        className="fixed inset-0 bg-[#0F172A]/50 dark:bg-black/65 backdrop-blur-[2px] cursor-default"
       />
 
       {/* Drawer Panel */}

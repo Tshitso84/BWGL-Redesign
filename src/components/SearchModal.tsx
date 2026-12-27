@@ -52,7 +52,7 @@ export function SearchModal({ open, onClose, onSelectProduct }: SearchModalProps
         type="button"
         aria-label="Close search"
         onClick={onClose}
-        className="fixed inset-0 bg-slate-heading/45 backdrop-blur-[2px] cursor-default"
+        className="fixed inset-0 bg-[#0F172A]/50 dark:bg-black/65 backdrop-blur-[2px] cursor-default"
       />
 
       <div className="relative z-10 w-full max-w-xl rounded-2xl bg-light-surface-container-lowest border border-light-outline-variant shadow-2xl overflow-hidden">

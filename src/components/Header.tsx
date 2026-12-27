@@ -1,10 +1,13 @@
 import { useState } from 'react';
-import { Menu, Search, ShoppingBag, X } from 'lucide-react';
+import { Menu, Moon, Search, ShoppingBag, Sun, X } from 'lucide-react';
 import { routeToHref, type AppRoute } from '../hooks/useRoute';
+import type { ResolvedTheme } from '../hooks/useTheme';
 
 interface HeaderProps {
   currentRoute: AppRoute;
   cartCount: number;
+  resolvedTheme: ResolvedTheme;
+  onToggleTheme: () => void;
   onNavigate: (route: AppRoute) => void;
   onOpenSearch: () => void;
   onOpenCart: () => void;
@@ -21,6 +24,8 @@ const NAV_LINKS: { route: AppRoute; label: string }[] = [
 export function Header({
   currentRoute,
   cartCount,
+  resolvedTheme,
+  onToggleTheme,
   onNavigate,
   onOpenSearch,
   onOpenCart,
@@ -35,6 +40,8 @@ export function Header({
     onNavigate(route);
     setMobileMenuOpen(false);
   };
+
+  const isDark = resolvedTheme === 'dark';
 
   return (
     <header className="sticky top-0 z-40 bg-light-surface-container-lowest/90 backdrop-blur-md border-b border-light-outline-variant">
@@ -75,8 +82,22 @@ export function Header({
           })}
         </nav>
 
-        {/* Zone 3: Search, Cart, Get a Quote */}
-        <div className="flex items-center gap-2.5 sm:gap-3 shrink-0">
+        {/* Zone 3: Theme, Search, Cart, Get a Quote */}
+        <div className="flex items-center gap-2 sm:gap-2.5 shrink-0">
+          <button
+            type="button"
+            onClick={onToggleTheme}
+            aria-label={isDark ? 'Switch to light mode' : 'Switch to dark mode'}
+            title={isDark ? 'Switch to light mode' : 'Switch to dark mode'}
+            className="inline-flex items-center justify-center w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-slate-heading hover:bg-light-surface-container-low transition-colors duration-150 shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary"
+          >
+            {isDark ? (
+              <Sun className="w-[18px] h-[18px]" aria-hidden="true" />
+            ) : (
+              <Moon className="w-[18px] h-[18px]" aria-hidden="true" />
+            )}
+          </button>
+
           <button
             type="button"
             onClick={onOpenSearch}

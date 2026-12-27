@@ -6,7 +6,7 @@ interface AnnouncementBarProps {
 
 export function AnnouncementBar({ onDismiss }: AnnouncementBarProps) {
   return (
-    <div className="bg-slate-heading text-light-on-primary">
+    <div className="bg-[#1E293B] dark:bg-[#0B0F0D] text-white border-b border-transparent dark:border-light-outline-variant/60">
       <div className="max-w-7xl mx-auto px-4 sm:px-8 py-2 flex items-center justify-between gap-4">
         <span className="w-7 shrink-0 hidden sm:inline-block" aria-hidden="true" />
         <p className="font-label text-xs font-semibold tracking-wide text-center leading-snug">
@@ -16,7 +16,7 @@ export function AnnouncementBar({ onDismiss }: AnnouncementBarProps) {
           type="button"
           onClick={onDismiss}
           aria-label="Dismiss delivery announcement"
-          className="inline-flex items-center justify-center w-7 h-7 rounded-full text-light-on-primary/80 hover:text-light-on-primary hover:bg-white/10 transition-colors duration-150 shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
+          className="inline-flex items-center justify-center w-7 h-7 rounded-full text-white/80 hover:text-white hover:bg-white/10 transition-colors duration-150 shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
         >
           <X className="w-4 h-4" aria-hidden="true" />
         </button>
