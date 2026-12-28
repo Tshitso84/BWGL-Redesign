@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { Menu, Moon, Search, ShoppingBag, Sun, X } from 'lucide-react';
+import { BrandMark } from './BrandLogo';
 import { routeToHref, type AppRoute } from '../hooks/useRoute';
 import type { ResolvedTheme } from '../hooks/useTheme';
 
@@ -52,9 +53,7 @@ export function Header({
           onClick={(e) => handleLinkClick(e, '/')}
           className="flex items-center gap-2.5 shrink-0 whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded-md"
         >
-          <span className="inline-flex items-center justify-center w-9 h-9 rounded-md bg-light-primary text-light-on-primary font-headline text-base font-bold">
-            B
-          </span>
+          <BrandMark className="w-9 h-9 shrink-0" />
           <span className="font-headline text-lg font-bold text-slate-heading tracking-tight">
             BWGL Group
           </span>

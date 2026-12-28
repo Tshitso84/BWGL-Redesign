@@ -1,4 +1,5 @@
 import { Mail, Phone } from 'lucide-react';
+import { BrandLockup } from './BrandLogo';
 import { EMAIL_ADDRESS, PAYMENT_METHODS, PHONE_DISPLAY } from '../data/catalog';
 import { routeToHref, type AppRoute } from '../hooks/useRoute';
 
@@ -19,9 +20,9 @@ export function Footer({ onNavigate }: FooterProps) {
           <a
             href={routeToHref('/')}
             onClick={(e) => handleLink(e, '/')}
-            className="font-headline text-lg font-bold text-slate-heading hover:text-light-primary transition-colors w-fit"
+            className="w-fit rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary"
           >
-            BWGL Group
+            <BrandLockup showTagline size="md" />
           </a>
           <p className="font-body text-sm leading-relaxed text-light-on-surface-variant max-w-sm">
             Merz Street, Heidelberg, Gauteng 1441. Quotes answered within 4 business hours (Mon–Fri 08:00–17:00).
