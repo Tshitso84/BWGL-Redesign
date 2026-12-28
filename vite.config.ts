@@ -28,6 +28,25 @@ export default defineConfig(() => {
           }
         },
       },
+      // Injects absolute HTTPS origin for OpenGraph / WhatsApp link previews
+      {
+        name: 'inject-og-origin',
+        transformIndexHtml(html: string): string {
+          const ghRepo = process.env.GITHUB_REPOSITORY;
+          let siteUrl = '';
+          if (ghRepo && ghRepo.includes('/')) {
+            const [owner, repo] = ghRepo.split('/');
+            siteUrl = repo.toLowerCase() === `${owner.toLowerCase()}.github.io`
+              ? `https://${owner}.github.io`
+              : `https://${owner}.github.io/${repo}`;
+          } else if (process.env.APP_URL && process.env.APP_URL !== 'MY_APP_URL') {
+            siteUrl = process.env.APP_URL.replace(/\/+$/, '');
+          } else {
+            siteUrl = 'https://tshitso84.github.io/BWGL-Redesign';
+          }
+          return html.replaceAll('__SITE_URL__', siteUrl);
+        },
+      },
     ],
     // Pre-bundle pre-installed React hook libraries at boot so lazy discovery
     // with HMR disabled cannot split React across mismatched .vite/deps hashes.
