@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { ChevronRight } from 'lucide-react';
+import headerTextureImage from '../assets/images/page_header_texture_1798399509365.jpg';
 import { routeToHref, type AppRoute } from '../hooks/useRoute';
 
 interface PageHeaderProps {
@@ -10,7 +11,7 @@ interface PageHeaderProps {
   onNavigate: (route: AppRoute) => void;
 }
 
-const HEADER_TEXTURE_IMAGE = '/src/assets/images/page_header_texture_1798399509365.jpg';
+const HEADER_TEXTURE_IMAGE = headerTextureImage;
 
 export function PageHeader({
   title,

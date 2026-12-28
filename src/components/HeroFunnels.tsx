@@ -1,12 +1,13 @@
 import { useState } from 'react';
 import { Building2, Leaf, Store } from 'lucide-react';
+import heroBgImage from '../assets/images/hero_bwgl_bg_1798387920485.jpg';
 import { routeToHref, type AppRoute } from '../hooks/useRoute';
 
 interface HeroFunnelsProps {
   onNavigate: (route: AppRoute) => void;
 }
 
-const HERO_BG_IMAGE = '/src/assets/images/hero_bwgl_bg_1798387920485.jpg';
+const HERO_BG_IMAGE = heroBgImage;
 
 export function HeroFunnels({ onNavigate }: HeroFunnelsProps) {
   const [imgFailed, setImgFailed] = useState(false);

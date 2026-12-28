@@ -1,4 +1,8 @@
 import type { CaseStudy, DeliveryEstimate, PackSize, Product } from '../types/store';
+import dishwashingImg from '../assets/images/boniclean_dishwashing_1798387350930.jpg';
+import pineGelImg from '../assets/images/boniclean_pine_gel_1798387351887.jpg';
+import bleachImg from '../assets/images/boniclean_bleach_1798387351964.jpg';
+import multipurposeImg from '../assets/images/boniclean_multipurpose_1798387352346.jpg';
 
 export const FREE_DELIVERY_THRESHOLD = 650;
 export const WHATSAPP_NUMBER = '27823076510';
@@ -19,7 +23,7 @@ export const PRODUCTS: Product[] = [
     restockDays: 30,
     ecoHighlights: ['Biodegradable surfactants', 'Phosphate-free formula', 'Recyclable 5L refill jug'],
     useCases: ['kitchens', 'dishes', 'grease', 'hospitality', 'canteens'],
-    image: '/src/assets/images/boniclean_dishwashing_1798387350930.jpg',
+    image: dishwashingImg,
     imageAlt: 'BoniClean by BWGL Group Eco Dishwashing Liquid 5L refill and 750ml bottle',
     variants: {
       '750ml': {
@@ -55,7 +59,7 @@ export const PRODUCTS: Product[] = [
     restockDays: 30,
     ecoHighlights: ['Derived from pine oil', 'Low-residue floor finish', 'High-yield thick gel'],
     useCases: ['floors', 'degreaser', 'bathrooms', 'workshops', 'tiles', 'mopping'],
-    image: '/src/assets/images/boniclean_pine_gel_1798387351887.jpg',
+    image: pineGelImg,
     imageAlt: 'BoniClean by BWGL Group Concentrated Pine Gel 5L bucket and 1L jar',
     variants: {
       '750ml': {
@@ -91,7 +95,7 @@ export const PRODUCTS: Product[] = [
     restockDays: 30,
     ecoHighlights: ['Stabilised active formula', 'Low-fume dilution profile', 'Commercial bulk ready'],
     useCases: ['disinfectant', 'bleach', 'washrooms', 'laundry', 'whitening', 'sanitise'],
-    image: '/src/assets/images/boniclean_bleach_1798387351964.jpg',
+    image: bleachImg,
     imageAlt: 'BoniClean by BWGL Group Active Hygiene Eco Bleach 5L container and 1L spray bottle',
     variants: {
       '750ml': {
@@ -127,7 +131,7 @@ export const PRODUCTS: Product[] = [
     restockDays: 30,
     ecoHighlights: ['Non-toxic surface safe', 'Zero harsh chemical fumes', 'Refills 10 spray bottles per litre'],
     useCases: ['desks', 'surfaces', 'office', 'glass', 'counters', 'spray', 'daily'],
-    image: '/src/assets/images/boniclean_multipurpose_1798387352346.jpg',
+    image: multipurposeImg,
     imageAlt: 'BoniClean by BWGL Group Multi-Purpose Cleaner 5L bulk refill and trigger spray bottle',
     variants: {
       '750ml': {
